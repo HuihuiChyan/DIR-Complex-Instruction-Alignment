@@ -94,7 +94,7 @@ bash ./judge_data_process/data_process.sh
 
 ### Quick Start with Pre-processed Dataset
 Download our processed dataset directly from Hugging Face:
-- [AIR Dataset](https://huggingface.co/datasets/MengGaoang/AIR)
+- [DIR Dataset](https://huggingface.co/datasets/huanghui1997/DIR)
 
 
 ### Compatible Models
