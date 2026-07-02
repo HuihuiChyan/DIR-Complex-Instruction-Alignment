@@ -3,7 +3,7 @@
 
 # DIR: Aligning LLMs with Complex Instruction via Document-grounded Iterative Refinement
 
-[![Hugging Face Datasets](https://img.shields.io/badge/🤗_Hugging_Face-Datasets-blue)](https://huggingface.co/datasets/MengGaoang/AIR)
+<!-- [![Hugging Face Datasets](https://img.shields.io/badge/🤗_Hugging_Face-Datasets-blue)](https://huggingface.co/datasets/MengGaoang/AIR) -->
 </div>
 
 ## 🌟 Overview
@@ -22,21 +22,21 @@ The framework produces more challenging and realistic instructions, leading to i
 - **Large-scale Dataset**: DIR-10K dataset with 10,000 complex instructions
 - **Enhanced Performance**: Significant improvements over existing instruction-following methods
 
-## ⚙️ Installation
+<!-- ## ⚙️ Installation
 
 ```bash
 git clone https://github.com/HuihuiChyan/DIR-Complex-Instruction-Alignment
 cd DIR
 pip install -r requirements.txt
-```
+``` -->
 
-## 📊 Dataset Preparation
+<!-- ## 📊 Dataset Preparation
 
 ### Download Dolma Dataset
 ```bash
 # Download dataset chunks
 huggingface-cli download --repo-type dataset --local-dir-use-symlinks False emozilla/dolma-v1_7-cc_en_head --local-dir ./data/dolma --include "*{000,001,002}_00000.parquet*"
-```
+``` -->
 
 ### Initial Processing
 ```bash
@@ -89,13 +89,15 @@ bash ./judge_data_process/data_process.sh
 - [Qwen2.5-72B-Instruct](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct) (for Qwen series)
 
 
-
 ## 🔄 Training
 
-### Quick Start with Pre-processed Dataset
+<!-- ### Quick Start with Pre-processed Dataset
 Download our processed dataset directly from Hugging Face:
-- [DIR Dataset](https://huggingface.co/datasets/huanghui1997/DIR)
+- [DIR Dataset](https://huggingface.co/datasets/huanghui1997/DIR) -->
 
+### Quick Start with Pre-processed Dataset
+
+We have already put the pre-processed dataset in `data` directory.
 
 ### Compatible Models
 We support training using [LlamaFactory](https://github.com/hiyouga/LLaMA-Factory) with the following models:
